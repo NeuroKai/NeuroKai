@@ -6,13 +6,22 @@ AI agents, tools and infrastructure for artists, labels, distributors and music 
 
 Music is not just art. It is structured data, economics and systems design. AI is not just generation. It is orchestration. NeuroKai builds the intelligence layer that helps operate, administer, develop, analyze and transform the music business, in the open.
 
+## Try the tools
+
+| Tool | Audience | Get started |
+| --- | --- | --- |
+| Music Catalog Validator | Artists, labels, distributors | [Browser preview](https://neurokai.github.io/music-catalog-toolkit/) · [Source and CLI](https://github.com/NeuroKai/music-catalog-toolkit) |
+| Royalty Waterfall | Artists, managers, labels | [Source and calculator instructions](https://github.com/NeuroKai/royalty-waterfall) |
+
+The catalog browser preview accepts simple CSV only. The Python libraries are the reference implementations. Releases are available in each product repository.
+
 ## Products
 
 ### [music-catalog-toolkit](https://github.com/NeuroKai/music-catalog-toolkit)
-Open tools for music metadata and catalog infrastructure: ISRC and UPC/EAN validation with check digits, context-aware catalog checks (a UPC identifies a release, an ISRC identifies a recording), and royalty split simulation in exact cents. For distributors, labels and catalog managers preparing migrations and deliveries. Status: working, tested, MIT licensed.
+Open tools for music metadata and catalog infrastructure: ISRC and UPC/EAN validation with check digits, context-aware catalog checks (a UPC identifies a release, an ISRC identifies a recording), and royalty split simulation in exact cents. For distributors, labels and catalog managers preparing migrations and deliveries. Status: early release (v0.1.0), MIT licensed. See [CI results](https://github.com/NeuroKai/music-catalog-toolkit/actions).
 
 ### [royalty-waterfall](https://github.com/NeuroKai/royalty-waterfall)
-Open simulator for the order money actually moves in an independent music deal: distributor fee, advance recoupment and net royalty splits, in exact cents. The calculation engine is deterministic; AI may explain a scenario, it never does the math. For artists, labels and executives modeling a deal before signing. Status: working, tested, MIT licensed.
+Open simulator for the order money actually moves in an independent music deal: distributor fee, advance recoupment and net royalty splits, in exact cents. The calculation engine is deterministic; AI may explain a scenario, it never does the math. For artists, labels and executives modeling a deal before signing. Status: early release (v0.1.0), MIT licensed. See [CI results](https://github.com/NeuroKai/royalty-waterfall/actions).
 
 ## Principles
 
@@ -27,4 +36,4 @@ Artist, label, distribution, rights and royalty, release and marketing, and exec
 
 ## Contributing
 
-Issues, reproducible bug reports and pull requests are welcome in each repository. See CONTRIBUTING there. Synthetic data only in examples and tests, never real catalogs or statements.
+Try a tool with synthetic data and tell us what worked, what was unclear and what is missing. [Catalog feedback](https://github.com/NeuroKai/music-catalog-toolkit/issues) · [Royalty feedback](https://github.com/NeuroKai/royalty-waterfall/issues). Issues, reproducible bug reports and pull requests are welcome in each repository. See CONTRIBUTING there. Synthetic data only in examples and tests, never real catalogs or statements.
