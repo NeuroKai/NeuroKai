@@ -1,26 +1,30 @@
 # NeuroKai
 
-AI x Music Infrastructure
+**Open intelligence for the music industry.**
 
-Building open systems where sound meets intelligence.
+AI agents, tools and infrastructure for artists, labels, distributors and music professionals.
 
-NeuroKai is a public lab for open tooling at the intersection of artificial intelligence, music metadata, royalty modeling and creative automation. The work here comes from real independent music distribution operations, turned into small, documented and reusable tools.
+Music is not just art. It is structured data, economics and systems design. AI is not just generation. It is orchestration. NeuroKai builds the intelligence layer that helps operate, administer, develop, analyze and transform the music business, in the open.
 
-## Projects
+## Products
 
-- [music-catalog-toolkit](https://github.com/NeuroKai/music-catalog-toolkit): ISRC and UPC validation, royalty split simulation and catalog duplicate detection before delivery to a distributor.
-- [royalty-waterfall](https://github.com/NeuroKai/royalty-waterfall): simulator for the order money actually moves in an independent music deal, distributor fee, advance recoupment and net splits, in exact cents.
+### [music-catalog-toolkit](https://github.com/NeuroKai/music-catalog-toolkit)
+Open tools for music metadata and catalog infrastructure: ISRC and UPC/EAN validation with check digits, context-aware catalog checks (a UPC identifies a release, an ISRC identifies a recording), and royalty split simulation in exact cents. For distributors, labels and catalog managers preparing migrations and deliveries. Status: working, tested, MIT licensed.
 
-## Focus areas
+### [royalty-waterfall](https://github.com/NeuroKai/royalty-waterfall)
+Open simulator for the order money actually moves in an independent music deal: distributor fee, advance recoupment and net royalty splits, in exact cents. The calculation engine is deterministic; AI may explain a scenario, it never does the math. For artists, labels and executives modeling a deal before signing. Status: working, tested, MIT licensed.
 
-- Structured music metadata pipelines
-- Royalty split simulation and financial modeling
-- Creative automation for independent artists and labels
-- AI-assisted maintainer workflows for open music infrastructure
+## Principles
 
-## Philosophy
+- **Deterministic where money and identifiers are involved.** Validation and calculation are code with tests, not model guesses.
+- **Privacy first.** Tools run locally, catalogs and statements are not sent anywhere.
+- **Interoperable and vendor neutral.** Open formats, documented rules, no lock-in.
+- **Honest status.** No invented adoption, features or certifications. What is listed here exists and is tested.
 
-Music is not just art. It is structured data, economics and systems design.
-AI is not just generation. It is orchestration.
+## Direction
 
-NK
+Artist, label, distribution, rights and royalty, release and marketing, and executive intelligence, built as core libraries first, then interfaces, agent infrastructure (skills and MCP) and products. Roadmap lives in each repository.
+
+## Contributing
+
+Issues, reproducible bug reports and pull requests are welcome in each repository. See CONTRIBUTING there. Synthetic data only in examples and tests, never real catalogs or statements.
