@@ -1,3 +1,5 @@
+<p align="center"><img src="brand/profile-banner.svg" alt="NeuroKai — Open music intelligence" width="100%"></p>
+
 # NeuroKai
 
 **Open intelligence for the music industry.**
@@ -44,6 +46,10 @@ Open simulator for the order money actually moves in an independent music deal: 
 - **Privacy first.** Tools run locally, catalogs and statements are not sent anywhere.
 - **Interoperable and vendor neutral.** Open formats, documented rules, no lock-in.
 - **Honest status.** No invented adoption, features or certifications. What is listed here exists and is tested.
+
+## Brand identity
+
+[Brand system and assets](brand/README.md) · [Installable skills](INSTALL.md)
 
 ## Direction
 
