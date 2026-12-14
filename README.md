@@ -11,9 +11,20 @@ Music is not just art. It is structured data, economics and systems design. AI i
 | Tool | Audience | Get started |
 | --- | --- | --- |
 | Music Catalog Validator | Artists, labels, distributors | [Browser preview](https://neurokai.github.io/music-catalog-toolkit/) · [Source and CLI](https://github.com/NeuroKai/music-catalog-toolkit) |
-| Royalty Waterfall | Artists, managers, labels | [Source and calculator instructions](https://github.com/NeuroKai/royalty-waterfall) |
+| Royalty Waterfall | Artists, managers, labels | [Browser calculator](https://neurokai.github.io/royalty-waterfall/) · [Source and CLI](https://github.com/NeuroKai/royalty-waterfall) |
 
 The catalog browser preview accepts simple CSV only. The Python libraries are the reference implementations. Releases are available in each product repository.
+
+## Installable AI Agent Skills
+
+| Skill | Use case |
+| --- | --- |
+| [Music Catalog Toolkit](https://github.com/NeuroKai/music-catalog-toolkit/tree/main/skills/music-catalog-toolkit) | Local metadata quality control and identifier checks |
+| [Music Catalog Guard](https://github.com/NeuroKai/music-catalog-toolkit/tree/main/skills/music-catalog-guard) | Read-only migration snapshot audit (experimental) |
+| [Royalty Waterfall](https://github.com/NeuroKai/royalty-waterfall/tree/main/skills/royalty-waterfall) | Deterministic royalty scenario modeling |
+| [NeuroKai Music Business](skills/neurokai-music-business/SKILL.md) | Route tasks to the right installed tool |
+
+Each product skill includes a SKILL.md and local Python scripts; the routing skill contains instructions only. [Installation and verification](INSTALL.md). No API key is needed for the local scripts.
 
 ## Products
 
