@@ -25,8 +25,8 @@ Start a new session and ask to use the installed skill. Verify the actual platfo
 Smoke tests, from the clone directory:
 
 ```sh
-python3 -m unittest discover -s music-catalog-toolkit/tests
-python3 -m unittest discover -s royalty-waterfall/tests
+(cd music-catalog-toolkit && python3 -m unittest discover -s tests)
+(cd royalty-waterfall && python3 -m unittest discover -s tests)
 python3 music-catalog-toolkit/skills/music-catalog-guard/scripts/catalog_guard.py music-catalog-toolkit/skills/music-catalog-guard/examples/source.csv music-catalog-toolkit/skills/music-catalog-guard/examples/target.csv
 ```
 
