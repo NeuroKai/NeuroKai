@@ -35,10 +35,10 @@ Compare local source and target catalog snapshots using [Music Catalog Guard](ht
 ## Products
 
 ### [music-catalog-toolkit](https://github.com/NeuroKai/music-catalog-toolkit)
-Open tools for music metadata and catalog infrastructure: ISRC and UPC/EAN validation with check digits, context-aware catalog checks (a UPC identifies a release, an ISRC identifies a recording), and royalty split simulation in exact cents. For distributors, labels and catalog managers preparing migrations and deliveries. Status: early release (v0.1.0), MIT licensed. See [CI results](https://github.com/NeuroKai/music-catalog-toolkit/actions).
+Open tools for music metadata and catalog infrastructure: ISRC and UPC/EAN validation with check digits, context-aware catalog checks (a UPC identifies a release, an ISRC identifies a recording), and royalty split simulation in exact cents. For distributors, labels and catalog managers preparing migrations and deliveries. Status: v0.2.0 on PyPI (`pip install music-catalog-toolkit`), MIT licensed. See [CI results](https://github.com/NeuroKai/music-catalog-toolkit/actions).
 
 ### [royalty-waterfall](https://github.com/NeuroKai/royalty-waterfall)
-Open simulator for the order money actually moves in an independent music deal: distributor fee, advance recoupment and net royalty splits, in exact cents. The calculation engine is deterministic; AI may explain a scenario, it never does the math. For artists, labels and executives modeling a deal before signing. Status: early release (v0.1.0), MIT licensed. See [CI results](https://github.com/NeuroKai/royalty-waterfall/actions).
+Open simulator for the order money actually moves in an independent music deal: distributor fee, advance recoupment and net royalty splits, in exact cents. The calculation engine is deterministic; AI may explain a scenario, it never does the math. For artists, labels and executives modeling a deal before signing. Status: v0.2.0 on PyPI (`pip install royalty-waterfall`), MIT licensed. See [CI results](https://github.com/NeuroKai/royalty-waterfall/actions).
 
 ## Principles
 
