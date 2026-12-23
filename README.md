@@ -1,60 +1,43 @@
-<p align="center"><img src="brand/profile-banner.svg" alt="NeuroKai — Open music intelligence" width="100%"></p>
+<p align="center"><img src="brand/profile-banner.svg" alt="NeuroKai | Open music intelligence" width="100%"></p>
 
 # NeuroKai
 
-**Open intelligence for the music industry.**
+**Open intelligence for the music industry.** I maintain open-source tools for the people who check catalogs, move releases between distributors and reconcile music royalties.
 
-AI agents, tools and infrastructure for artists, labels, distributors and music professionals.
+[Try the catalog validator](https://neurokai.github.io/music-catalog-toolkit/) · [Model a royalty split](https://neurokai.github.io/royalty-waterfall/) · [Explore the projects](https://neurokai.github.io/)
 
-Music is not just art. It is structured data, economics and systems design. AI is not just generation. It is orchestration. NeuroKai builds the intelligence layer that helps operate, administer, develop, analyze and transform the music business, in the open.
+## Two tracks share a barcode. Is that a problem?
 
-## Try the tools
+It depends on the release. Open the [Music Catalog Toolkit demo](https://neurokai.github.io/music-catalog-toolkit/), choose **Clean example** and change the second product ID to `demo-02`. Validate again. The same barcode now points to two releases. A repeated ISRC is a separate question about the recording.
 
-| Tool | Audience | Get started |
+Try it without an account or a real catalog. [English](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/quickstart.md#english) · [Português](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/quickstart.md#português) · [Español](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/quickstart.md#español)
+
+## Projects I maintain
+
+| Project | What you can check | Reproduce the result |
 | --- | --- | --- |
-| Music Catalog Validator | Artists, labels, distributors | [Browser preview](https://neurokai.github.io/music-catalog-toolkit/) · [Source and CLI](https://github.com/NeuroKai/music-catalog-toolkit) |
-| Royalty Waterfall | Artists, managers, labels | [Browser calculator](https://neurokai.github.io/royalty-waterfall/) · [Source and CLI](https://github.com/NeuroKai/royalty-waterfall) |
+| [Music Catalog Toolkit](https://github.com/NeuroKai/music-catalog-toolkit) | ISRC format, UPC/EAN check digits and conflicting release IDs in a CSV | [Expected JSON](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/examples/catalog-demo.report.json) · [Installed CLI tests](https://github.com/NeuroKai/music-catalog-toolkit/actions/workflows/installation.yml) |
+| [Music Catalog Guard](https://github.com/NeuroKai/music-catalog-guard) | Missing recordings, ambiguous matches and changed metadata across two snapshots | [Synthetic snapshots](https://github.com/NeuroKai/music-catalog-guard/tree/main/skills/music-catalog-guard/examples) · [Local MCP tools](https://github.com/NeuroKai/music-catalog-guard/blob/main/skills/music-catalog-guard/MCP.md) |
+| [Royalty Waterfall](https://github.com/NeuroKai/royalty-waterfall) | How fees and advance recoupment affect each participant’s payout, down to the cent | [Interactive calculator](https://neurokai.github.io/royalty-waterfall/) · [Calculation tests](https://github.com/NeuroKai/royalty-waterfall/actions/workflows/tests.yml) |
 
-The catalog browser preview supports quoted CSV fields and comma, semicolon or tab delimiters. The Python libraries are the reference implementations. Releases are available in each product repository.
+## Use the tools locally
 
-## Installable AI Agent Skills
+```sh
+python -m pip install music-catalog-toolkit royalty-waterfall
+music-catalog-check --help
+royalty-waterfall --gross 10000 --fee 20 --advance 1000 --split Artist:70 --split Label:30
+```
 
-| Skill | Use case |
-| --- | --- |
-| [Music Catalog Toolkit](https://github.com/NeuroKai/music-catalog-toolkit/tree/main/skills/music-catalog-toolkit) | Local metadata quality control and identifier checks |
-| [Music Catalog Guard](https://github.com/NeuroKai/music-catalog-toolkit/tree/main/skills/music-catalog-guard) | Read-only migration snapshot audit (experimental) |
-| [Royalty Waterfall](https://github.com/NeuroKai/royalty-waterfall/tree/main/skills/royalty-waterfall) | Deterministic royalty scenario modeling |
-| [NeuroKai Music Business](skills/neurokai-music-business/SKILL.md) | Route tasks to the right installed tool |
+The example leaves 7,000 to split. The artist receives 4,900 and the label receives 2,100. [Catalog package](https://pypi.org/project/music-catalog-toolkit/) · [Royalty package](https://pypi.org/project/royalty-waterfall/)
 
-Each product skill includes a SKILL.md and local Python scripts; the routing skill contains instructions only. [Installation and verification](INSTALL.md). No API key is needed for the local scripts.
+For agent workflows, [install the skills](INSTALL.md) or inspect the [music business routing skill](skills/neurokai-music-business/SKILL.md). The local Python tools handle the checks and calculations. Catalog Guard is experimental. Snapshot comparisons cannot establish rights, delivery or stream continuity.
 
-## Catalog Guard: migration evidence
+## Help improve interoperability
 
-Compare local source and target catalog snapshots using [Music Catalog Guard](https://github.com/NeuroKai/music-catalog-toolkit/tree/main/skills/music-catalog-guard). The experimental auditor reports missing occurrences, ambiguous matches and metadata differences; it does not verify platform delivery or authorize takedowns. An optional [local MCP adapter](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/skills/music-catalog-guard/MCP.md) exposes read-only identifier and snapshot checks. [Synthetic benchmark and integration CI](https://github.com/NeuroKai/music-catalog-toolkit/actions/workflows/catalog-guard-integrations.yml) and clean Python wheel installation checks are public.
+- **Testing a catalog export?** [Follow the verification checklist](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/independent-verification.md) and [report what you observed](https://github.com/NeuroKai/music-catalog-toolkit/issues/4). Include your version and the expected and actual results.
+- **Building a catalog integration?** Start with the [column aliases and exit codes](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/rules.md). [Propose an export format](https://github.com/NeuroKai/music-catalog-toolkit/issues/new) with fictional headers and records.
+- **Checking payout rounding?** [Share a synthetic calculation](https://github.com/NeuroKai/royalty-waterfall/issues/4) that someone else can repeat.
 
-## Products
+Please use invented examples only. Keep private catalogs, statements and contracts out of public reports.
 
-### [music-catalog-toolkit](https://github.com/NeuroKai/music-catalog-toolkit)
-Open tools for music metadata and catalog infrastructure: ISRC and UPC/EAN validation with check digits, context-aware catalog checks (a UPC identifies a release, an ISRC identifies a recording), and royalty split simulation in exact cents. For distributors, labels and catalog managers preparing migrations and deliveries. Status: v0.2.0 on PyPI (`pip install music-catalog-toolkit`), MIT licensed. See [CI results](https://github.com/NeuroKai/music-catalog-toolkit/actions).
-
-### [royalty-waterfall](https://github.com/NeuroKai/royalty-waterfall)
-Open simulator for the order money actually moves in an independent music deal: distributor fee, advance recoupment and net royalty splits, in exact cents. The calculation engine is deterministic; AI may explain a scenario, it never does the math. For artists, labels and executives modeling a deal before signing. Status: v0.2.0 on PyPI (`pip install royalty-waterfall`), MIT licensed. See [CI results](https://github.com/NeuroKai/royalty-waterfall/actions).
-
-## Principles
-
-- **Deterministic where money and identifiers are involved.** Validation and calculation are code with tests, not model guesses.
-- **Privacy first.** Tools run locally, catalogs and statements are not sent anywhere.
-- **Interoperable and vendor neutral.** Open formats, documented rules, no lock-in.
-- **Honest status.** No invented adoption, features or certifications. What is listed here exists and is tested.
-
-## Brand identity
-
-[Brand system and assets](brand/README.md) · [Installable skills](INSTALL.md)
-
-## Direction
-
-Artist, label, distribution, rights and royalty, release and marketing, and executive intelligence, built as core libraries first, then interfaces, agent infrastructure (skills and MCP) and products. Roadmap lives in each repository.
-
-## Contributing
-
-Try a tool with synthetic data and tell us what worked, what was unclear and what is missing. [Catalog feedback](https://github.com/NeuroKai/music-catalog-toolkit/issues) · [Royalty feedback](https://github.com/NeuroKai/royalty-waterfall/issues). Issues, reproducible bug reports and pull requests are welcome in each repository. See CONTRIBUTING there. Synthetic data only in examples and tests, never real catalogs or statements.
+[Brand assets](brand/README.md) · [Toolkit releases](https://github.com/NeuroKai/music-catalog-toolkit/releases) · [Synthetic benchmark](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/benchmark.md)
