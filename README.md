@@ -10,7 +10,7 @@
 
 It depends on the release. Open the [Music Catalog Toolkit demo](https://neurokai.github.io/music-catalog-toolkit/), choose **Clean example** and change the second product ID to `demo-02`. Validate again. The same barcode now points to two releases. A repeated ISRC is a separate question about the recording.
 
-Try it without an account or a real catalog. [English](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/quickstart.md#english) · [Português](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/quickstart.md#português) · [Español](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/quickstart.md#español)
+Try it in [English](https://neurokai.github.io/music-catalog-toolkit/#en), [Português](https://neurokai.github.io/music-catalog-toolkit/#pt) or [Español](https://neurokai.github.io/music-catalog-toolkit/#es). Download the standalone page to use it offline. [Follow the example](https://neurokai.github.io/catalog-checks/) or [add the check to your own workflow](https://github.com/NeuroKai/neurokai.github.io/blob/main/.github/workflows/catalog.yml).
 
 ## Projects I maintain
 
@@ -30,9 +30,19 @@ royalty-waterfall --gross 10000 --fee 20 --advance 1000 --split Artist:70 --spli
 
 The example leaves 7,000 to split. The artist receives 4,900 and the label receives 2,100. [Catalog package](https://pypi.org/project/music-catalog-toolkit/) · [Royalty package](https://pypi.org/project/royalty-waterfall/)
 
-For agent workflows, [install the skills](INSTALL.md) or inspect the [music business routing skill](skills/neurokai-music-business/SKILL.md). The local Python tools handle the checks and calculations. Catalog Guard is experimental. Snapshot comparisons cannot establish rights, delivery or stream continuity.
+## Agent workflows
+
+[Choose a skill](INSTALL.md) for metadata, migration audits or royalty calculations. Preview the available skills with the optional CLI before installing.
+
+```sh
+DISABLE_TELEMETRY=1 npx skills@1.12.2 add NeuroKai/music-catalog-toolkit --list
+```
+
+The [music business routing skill](skills/neurokai-music-business/SKILL.md) helps choose among the tools. The local Python tools handle the checks and calculations. Catalog Guard is experimental. Snapshot comparisons cannot establish rights, delivery or stream continuity.
 
 ## Help improve interoperability
+
+[Find a first contribution](https://github.com/search?type=issues&q=is%3Aissue%20is%3Aopen%20user%3ANeuroKai%20label%3A%22good%20first%20issue%22) · [How a community contribution added a column alias](https://github.com/NeuroKai/music-catalog-toolkit/pull/17)
 
 - **Testing a catalog export?** [Follow the verification checklist](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/independent-verification.md) and [report what you observed](https://github.com/NeuroKai/music-catalog-toolkit/issues/4). Include your version and the expected and actual results.
 - **Building a catalog integration?** Start with the [column aliases and exit codes](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/rules.md). [Propose an export format](https://github.com/NeuroKai/music-catalog-toolkit/issues/new) with fictional headers and records.

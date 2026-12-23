@@ -1,6 +1,37 @@
 # Install NeuroKai Agent Skills
 
-Review all source files before installing. These commands use Git and a local shell, with Python 3.9+ for product skills. Choose a new working directory; do not overwrite existing skill folders.
+Pick the task you need. The three product skills include Python scripts. The routing skill only helps the agent choose a tool. Review the source before installing and use synthetic data when testing an agent.
+
+| Task | Source | First check |
+| --- | --- | --- |
+| Validate a CSV | [music-catalog-toolkit](https://github.com/NeuroKai/music-catalog-toolkit/tree/main/skills/music-catalog-toolkit) | Two recordings on one release should share a barcode without a conflict. |
+| Compare snapshots | [music-catalog-guard](https://github.com/NeuroKai/music-catalog-guard/tree/main/skills/music-catalog-guard) | The included target lacks one recording. |
+| Model a payout | [royalty-waterfall](https://github.com/NeuroKai/royalty-waterfall/tree/main/skills/royalty-waterfall) | After a 20% fee and 100 in recoupment, 1,000 leaves 700 to split. |
+| Select a tool | [neurokai-music-business](skills/neurokai-music-business/SKILL.md) | Ask which installed skill handles a migration comparison. |
+
+## Optional CLI
+
+With Node.js, Git and a POSIX shell, inspect the [CLI](https://github.com/vercel-labs/skills) and list the skills. The first invocation may download the CLI. Listing does not install a skill.
+
+```sh
+export DISABLE_TELEMETRY=1
+npx skills@1.12.2 add NeuroKai/music-catalog-toolkit --list
+```
+
+Choose the relevant command, then select the destination in the interactive installer. The catalog toolkit also carries a bundled migration skill. Prefer the standalone Guard repository for migration work. Install each skill once.
+
+```sh
+npx skills@1.12.2 add NeuroKai/music-catalog-toolkit --skill music-catalog-toolkit
+npx skills@1.12.2 add NeuroKai/music-catalog-guard --skill music-catalog-guard
+npx skills@1.12.2 add NeuroKai/royalty-waterfall --skill royalty-waterfall
+npx skills@1.12.2 add NeuroKai/NeuroKai --skill neurokai-music-business
+```
+
+[Discovery checks](https://github.com/NeuroKai/NeuroKai/actions/workflows/discovery.yml) use list mode only. The external CLI has [its own telemetry settings](https://www.skills.sh/docs/cli). The environment variable above disables telemetry for these commands in the same shell. Use the manual option below to avoid the external CLI.
+
+## Manual installation
+
+These commands use Git and a local shell, with Python 3.9+ for product skills. Choose a new working directory and avoid overwriting existing skill folders.
 
 ```sh
 git clone https://github.com/NeuroKai/music-catalog-toolkit.git
@@ -28,6 +59,7 @@ Smoke tests, from the clone directory:
 ```sh
 (cd music-catalog-toolkit && python3 -m unittest discover -s tests)
 (cd royalty-waterfall && python3 -m unittest discover -s tests)
+(cd music-catalog-guard && python3 -m unittest discover -s tests)
 python3 music-catalog-guard/skills/music-catalog-guard/scripts/catalog_guard.py music-catalog-guard/skills/music-catalog-guard/examples/source.csv music-catalog-guard/skills/music-catalog-guard/examples/target.csv
 ```
 
