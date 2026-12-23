@@ -4,6 +4,7 @@ Review all source files before installing. These commands use Git and a local sh
 
 ```sh
 git clone https://github.com/NeuroKai/music-catalog-toolkit.git
+git clone https://github.com/NeuroKai/music-catalog-guard.git
 git clone https://github.com/NeuroKai/royalty-waterfall.git
 git clone https://github.com/NeuroKai/NeuroKai.git
 ```
@@ -15,7 +16,7 @@ Example for Codex, when the destination folders do not already exist:
 ```sh
 mkdir -p ~/.agents/skills
 cp -R music-catalog-toolkit/skills/music-catalog-toolkit ~/.agents/skills/
-cp -R music-catalog-toolkit/skills/music-catalog-guard ~/.agents/skills/
+cp -R music-catalog-guard/skills/music-catalog-guard ~/.agents/skills/
 cp -R royalty-waterfall/skills/royalty-waterfall ~/.agents/skills/
 cp -R NeuroKai/skills/neurokai-music-business ~/.agents/skills/
 ```
@@ -27,7 +28,7 @@ Smoke tests, from the clone directory:
 ```sh
 (cd music-catalog-toolkit && python3 -m unittest discover -s tests)
 (cd royalty-waterfall && python3 -m unittest discover -s tests)
-python3 music-catalog-toolkit/skills/music-catalog-guard/scripts/catalog_guard.py music-catalog-toolkit/skills/music-catalog-guard/examples/source.csv music-catalog-toolkit/skills/music-catalog-guard/examples/target.csv
+python3 music-catalog-guard/skills/music-catalog-guard/scripts/catalog_guard.py music-catalog-guard/skills/music-catalog-guard/examples/source.csv music-catalog-guard/skills/music-catalog-guard/examples/target.csv
 ```
 
 The last command intentionally exits 1 because the synthetic destination lacks one occurrence. Do not interpret a successful run as proof of delivery or payment. Review source, pin a verified commit for reproducibility, and update deliberately. Compatibility with each agent UI has not been certified.
