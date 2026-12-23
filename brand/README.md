@@ -1,4 +1,4 @@
-# NeuroKai Brand Identity / v1.0 — Raw Signal
+# NeuroKai Brand Identity / v1.0
 
 The approved brush-tag wordmark is the sole logo direction. These SVG assets are simplified traces of the approved raster mark for compact web use; the original raster supplied by the founder remains the high-resolution reference. Do not redesign the lettering, audio-wave underline, red accent or overall silhouette.
 
