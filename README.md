@@ -8,7 +8,7 @@
 
 ## What can I post about my song?
 
-[Promote My Song](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md) turns one detail about your track into three short video scripts you can film in one take, without showing your face. Try the copy-and-paste version in [Português](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#português), [Español](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#español) or [English](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#english).
+[Promote My Song](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md) turns one detail about your track into three short video scripts you can film in one take, without showing your face. Try the copy-and-paste version in [Português](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#português), [Español](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#español) or [English](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#english). Standalone repo: [NeuroKai/promote-my-song](https://github.com/NeuroKai/promote-my-song) - Try it: [neurokai.github.io/promote-my-song](https://neurokai.github.io/promote-my-song/).
 
 ## Two tracks share a barcode. Is that a problem?
 
