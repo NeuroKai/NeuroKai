@@ -2,9 +2,13 @@
 
 # NeuroKai
 
-**Open intelligence for the music industry.** I maintain open-source tools for the people who check catalogs, move releases between distributors and reconcile music royalties.
+**Open intelligence for the music industry.** I build open-source tools for artists promoting a song and for people who check catalogs, move releases between distributors and reconcile music royalties.
 
 [Try the catalog validator](https://neurokai.github.io/music-catalog-toolkit/) · [Model a royalty split](https://neurokai.github.io/royalty-waterfall/) · [Explore the projects](https://neurokai.github.io/)
+
+## What can I post about my song?
+
+[Promote My Song](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md) turns one detail about your track into three short video scripts you can film in one take, without showing your face. Try the copy-and-paste version in [Português](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#português), [Español](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#español) or [English](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#english).
 
 ## Two tracks share a barcode. Is that a problem?
 
@@ -32,7 +36,7 @@ The example leaves 7,000 to split. The artist receives 4,900 and the label recei
 
 ## Agent workflows
 
-[Choose a skill](INSTALL.md) for metadata, migration audits or royalty calculations. Preview the available skills with the optional CLI before installing.
+[Choose a skill](INSTALL.md) for song promotion, metadata, migration audits or royalty calculations. Preview the available skills with the optional CLI before installing.
 
 ```sh
 DISABLE_TELEMETRY=1 npx skills@1.12.2 add NeuroKai/music-catalog-toolkit --list

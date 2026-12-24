@@ -1,0 +1,4 @@
+interface:
+  display_name: "Promote My Song"
+  short_description: "Plan three short videos from one song and one phone shoot"
+  default_prompt: "Use $promote-my-song to turn one detail about my track into three videos I can shoot without showing my face."
