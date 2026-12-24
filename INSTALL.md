@@ -10,6 +10,16 @@ Pick the task you need. Promote My Song works with text alone. The three catalog
 | Model a payout | [royalty-waterfall](https://github.com/NeuroKai/royalty-waterfall/tree/main/skills/royalty-waterfall) | After a 20% fee and 100 in recoupment, 1,000 leaves 700 to split. |
 | Select a tool | [neurokai-music-business](skills/neurokai-music-business/SKILL.md) | Ask which installed skill handles a migration comparison. |
 
+## Read a mix report without installing a skill
+
+[Open the silent Audio Lab example](https://neurokai.github.io/audio-lab/?demo=1#en) and choose **Copy for AI**. Paste the example into a text assistant. If clipboard access is blocked, download the example JSON instead. No plugin or audio upload is required.
+
+> Which two timestamps deserve a listening check? For each, explain one possible cause, one uncertainty and one reversible test. Use the numbers only. Do not claim you heard the recording.
+
+**Check the answer.** The fictional report marks a peak at 13.25 seconds and a mono drop of 8.4 dB at 39 seconds. The numbers alone cannot identify a specific instrument or prove audible distortion.
+
+For your own work, review the text before sending it to an assistant. The report contains measurements. **Copy example link** shares only the public teaching example.
+
 ## Optional CLI
 
 With Node.js, Git and a POSIX shell, inspect the [CLI](https://github.com/vercel-labs/skills) and list the skills. The first invocation may download the CLI. Listing does not install a skill.

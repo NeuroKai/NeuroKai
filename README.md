@@ -2,13 +2,19 @@
 
 # NeuroKai
 
-**Open intelligence for the music industry.** I build open-source tools for artists promoting a song and for people who check catalogs, move releases between distributors and reconcile music royalties.
+**Free tools for musicians, producers and catalog teams.** Check a mix, catch a release conflict or plan a video for your song. The browser checks run on your device.
 
-[Try the catalog validator](https://neurokai.github.io/music-catalog-toolkit/) · [Model a royalty split](https://neurokai.github.io/royalty-waterfall/) · [Explore the projects](https://neurokai.github.io/)
+[Check a catalog](https://neurokai.github.io/music-catalog-toolkit/) · [Check a mix](https://neurokai.github.io/audio-lab/) · [Plan a video](https://neurokai.github.io/promote-my-song/) · [Model royalties](https://neurokai.github.io/royalty-waterfall/)
+
+## Does your chorus lose power in mono?
+
+Open the **Audio Lab** example in [English](https://neurokai.github.io/audio-lab/?demo=1#en), [Português](https://neurokai.github.io/audio-lab/?demo=1#pt) or [Español](https://neurokai.github.io/audio-lab/?demo=1#es). The silent report flags an 8.4 dB drop at **0:39**. Try your own stereo mix and toggle **Mono** during the chorus. Can you still hear the same vocal details?
+
+[See how the meter works](https://github.com/NeuroKai/neurokai.github.io/tree/main/audio-lab) · [Interpret the example with an assistant](https://github.com/NeuroKai/NeuroKai/blob/main/INSTALL.md#read-a-mix-report-without-installing-a-skill)
 
 ## What can I post about my song?
 
-[Promote My Song](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md) turns one detail about your track into three short video scripts you can film in one take, without showing your face. Try the copy-and-paste version in [Português](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#português), [Español](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#español) or [English](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#english). Standalone repo: [NeuroKai/promote-my-song](https://github.com/NeuroKai/promote-my-song) - Try it: [neurokai.github.io/promote-my-song](https://neurokai.github.io/promote-my-song/).
+[Promote My Song](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md) turns one detail about your track into three short video scripts you can film in one take, without showing your face. Try the copy-and-paste version in [Português](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#português), [Español](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#español) or [English](https://github.com/NeuroKai/NeuroKai/blob/main/PROMOTE-MY-SONG.md#english). [Try it in the browser](https://neurokai.github.io/promote-my-song/) or [inspect the skill](https://github.com/NeuroKai/promote-my-song).
 
 ## Two tracks share a barcode. Is that a problem?
 
@@ -21,6 +27,7 @@ Try it in [English](https://neurokai.github.io/music-catalog-toolkit/#en), [Port
 | Project | What you can check | Reproduce the result |
 | --- | --- | --- |
 | [Music Catalog Toolkit](https://github.com/NeuroKai/music-catalog-toolkit) | ISRC format, UPC/EAN check digits and conflicting release IDs in a CSV | [Expected JSON](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/examples/catalog-demo.report.json) · [Installed CLI tests](https://github.com/NeuroKai/music-catalog-toolkit/actions/workflows/installation.yml) |
+| [Audio Lab](https://github.com/NeuroKai/neurokai.github.io/tree/main/audio-lab) | Peaks, level differences and mono compatibility in a browser | [Numeric fixtures](https://github.com/NeuroKai/neurokai.github.io/blob/main/.github/tests/audio-lab.cjs) · [Run the example](https://neurokai.github.io/audio-lab/?demo=1#en) |
 | [Music Catalog Guard](https://github.com/NeuroKai/music-catalog-guard) | Missing recordings, ambiguous matches and changed metadata across two snapshots | [Synthetic snapshots](https://github.com/NeuroKai/music-catalog-guard/tree/main/skills/music-catalog-guard/examples) · [Local MCP tools](https://github.com/NeuroKai/music-catalog-guard/blob/main/skills/music-catalog-guard/MCP.md) |
 | [Royalty Waterfall](https://github.com/NeuroKai/royalty-waterfall) | How fees and advance recoupment affect each participant’s payout, down to the cent | [Interactive calculator](https://neurokai.github.io/royalty-waterfall/) · [Calculation tests](https://github.com/NeuroKai/royalty-waterfall/actions/workflows/tests.yml) |
 
