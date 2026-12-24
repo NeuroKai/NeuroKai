@@ -1,9 +1,10 @@
 # Install NeuroKai Agent Skills
 
-Pick the task you need. The three product skills include Python scripts. The routing skill only helps the agent choose a tool. Review the source before installing and use synthetic data when testing an agent.
+Pick the task you need. Promote My Song works with text alone. The three catalog and royalty skills include Python scripts. The routing skill only helps the agent choose a tool. Review the source before installing and use synthetic data when testing an agent.
 
 | Task | Source | First check |
 | --- | --- | --- |
+| Plan three short videos | [promote-my-song](skills/promote-my-song/SKILL.md) | [Try one shot with a sheet of paper](PROMOTE-MY-SONG.md) in English, Portuguese or Spanish. |
 | Validate a CSV | [music-catalog-toolkit](https://github.com/NeuroKai/music-catalog-toolkit/tree/main/skills/music-catalog-toolkit) | Two recordings on one release should share a barcode without a conflict. |
 | Compare snapshots | [music-catalog-guard](https://github.com/NeuroKai/music-catalog-guard/tree/main/skills/music-catalog-guard) | The included target lacks one recording. |
 | Model a payout | [royalty-waterfall](https://github.com/NeuroKai/royalty-waterfall/tree/main/skills/royalty-waterfall) | After a 20% fee and 100 in recoupment, 1,000 leaves 700 to split. |
@@ -24,6 +25,7 @@ Choose the relevant command, then select the destination in the interactive inst
 npx skills@1.12.2 add NeuroKai/music-catalog-toolkit --skill music-catalog-toolkit
 npx skills@1.12.2 add NeuroKai/music-catalog-guard --skill music-catalog-guard
 npx skills@1.12.2 add NeuroKai/royalty-waterfall --skill royalty-waterfall
+npx skills@1.12.2 add NeuroKai/NeuroKai --skill promote-my-song
 npx skills@1.12.2 add NeuroKai/NeuroKai --skill neurokai-music-business
 ```
 
@@ -49,6 +51,7 @@ mkdir -p ~/.agents/skills
 cp -R music-catalog-toolkit/skills/music-catalog-toolkit ~/.agents/skills/
 cp -R music-catalog-guard/skills/music-catalog-guard ~/.agents/skills/
 cp -R royalty-waterfall/skills/royalty-waterfall ~/.agents/skills/
+cp -R NeuroKai/skills/promote-my-song ~/.agents/skills/
 cp -R NeuroKai/skills/neurokai-music-business ~/.agents/skills/
 ```
 
