@@ -31,10 +31,10 @@ Try it in [English](https://neurokai.github.io/music-catalog-toolkit/#en), [Port
 
 ## Use the tools locally
 
-In a fresh Python 3.9+ environment, install the [reviewed Toolkit revision](https://github.com/NeuroKai/music-catalog-toolkit/commit/74702876796e4453ddee105878f7e375288d10ee) and the royalty calculator. If you already use Toolkit 0.2.1, [compare your export headers](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/upgrade.md) before changing your workflow.
+In a fresh Python 3.9+ environment, install the [Toolkit 0.3.0 release](https://github.com/NeuroKai/music-catalog-toolkit/releases/tag/v0.3.0) and the royalty calculator. If you already use Toolkit 0.2.1, [compare your export headers](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/upgrade.md) before changing your workflow.
 
 ```sh
-python -m pip install "music-catalog-toolkit @ https://github.com/NeuroKai/music-catalog-toolkit/archive/74702876796e4453ddee105878f7e375288d10ee.zip"
+python -m pip install music-catalog-toolkit==0.3.0
 python -m pip install royalty-waterfall
 music-catalog-check --help
 royalty-waterfall --gross 10000 --fee 20 --advance 1000 --split Artist:70 --split Label:30

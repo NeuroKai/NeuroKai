@@ -18,7 +18,7 @@ Save the [two-track example](https://github.com/NeuroKai/music-catalog-toolkit/b
 python3 music-catalog-toolkit/skills/music-catalog-toolkit/scripts/catalog_check.py catalog.csv --format json
 ```
 
-Expect one barcode conflict and exit 1. Change only `Outro` to `Luz` and run it again. Expect `[]` and exit 0. To test a copied skill, point the command at the installed script. Updating the Python package leaves previously copied skill files unchanged.
+Expect one barcode conflict and exit 1. Change only `Outro` to `Luz` and run it again. Expect `[]` and exit 0. To test a copied skill, point the command at the installed script. Updating the Python package leaves previously copied skill files unchanged. To compare the same example with the [0.3.0 Python package](https://pypi.org/project/music-catalog-toolkit/0.3.0/), run `music-catalog-check catalog.csv --format json` in its environment. Expect the same results for both files.
 
 ## Read a mix report without installing a skill
 
