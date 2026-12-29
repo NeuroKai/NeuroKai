@@ -10,6 +10,16 @@ Pick the task you need. Promote My Song works with text alone. The three catalog
 | Model a payout | [royalty-waterfall](https://github.com/NeuroKai/royalty-waterfall/tree/main/skills/royalty-waterfall) | After a 20% fee and 100 in recoupment, 1,000 leaves 700 to split. |
 | Select a tool | [neurokai-music-business](skills/neurokai-music-business/SKILL.md) | Ask which installed skill handles a migration comparison. |
 
+## Verify the installed catalog checker
+
+Save the [two-track example](https://github.com/NeuroKai/music-catalog-toolkit/blob/main/docs/upgrade.md) as `catalog.csv`. From a folder containing that file and the cloned repository, run the skill script directly.
+
+```sh
+python3 music-catalog-toolkit/skills/music-catalog-toolkit/scripts/catalog_check.py catalog.csv --format json
+```
+
+Expect one barcode conflict and exit 1. Change only `Outro` to `Luz` and run it again. Expect `[]` and exit 0. To test a copied skill, point the command at the installed script. Updating the Python package leaves previously copied skill files unchanged.
+
 ## Read a mix report without installing a skill
 
 [Open the silent Audio Lab example](https://neurokai.github.io/audio-lab/?demo=1#en) and choose **Copy for AI**. Paste the example into a text assistant. If clipboard access is blocked, download the example JSON instead. No plugin or audio upload is required.
